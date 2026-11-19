@@ -43,18 +43,6 @@ I'm a software and web developer driven by curiosity and the challenge of turnin
 | Infrastructure | Docker, deployment workflows, hosting, and system administration |
 | Software engineering | Maintainable code, databases, application security, and system design |
 
-## Featured projects
-
-A selection of projects I've built or am actively exploring. Visit each repository for its implementation, documentation, and development progress.
-
-| Project | Overview |
-| --- | --- |
-| [**Frank-XMD**](https://github.com/otienofrank27/Frank-XMD) | A WhatsApp automation project designed around independent user sessions. |
-| [**FRANKY HOST**](https://github.com/otienofrank27/FRANKY-HOST) | A self-built hosting panel focused on Docker-based infrastructure. |
-| [**University Student Information Management System**](https://github.com/otienofrank27/University-Student-Information-Management-System) | A system for managing university student information and academic records. |
-| [**Dalla AI**](https://github.com/frankmarvin/Dalla-AI) | An AI assistant interface project. |
-| [**Dalla GPA Calculator**](https://github.com/frankmarvin/DallaGPA-Calc) | A student-focused GPA calculation and academic tracking project. |
-
 ## Tech stack
 
 *Technologies I work with and continue to explore.*
