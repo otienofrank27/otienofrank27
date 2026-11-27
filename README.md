@@ -10,7 +10,7 @@
   <p>
     <a href="https://github.com/otienofrank27"><img src="https://img.shields.io/badge/GitHub-otienofrank27-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
     <a href="https://www.youtube.com/@FrankM-12"><img src="https://img.shields.io/badge/YouTube-FrankM--12-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube channel" /></a>
-    <a href="https://www.instagram.com/frankmarvin_1/"><img src="https://img.shields.io/badge/Instagram-frankmarvin__1-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram profile" /></a>
+    <a href="https://www.instagram.com/_frank.ma/"><img src="https://img.shields.io/badge/Instagram-_frank.ma-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram profile" /></a>
     <a href="https://wa.me/254748642275"><img src="https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp contact" /></a>
   </p>
 
@@ -104,7 +104,7 @@ I'm always glad to connect with fellow developers, exchange ideas, and explore o
 <p>
   <a href="https://github.com/otienofrank27"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="Follow on GitHub" /></a>
   <a href="https://wa.me/254748642275"><img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Message on WhatsApp" /></a>
-  <a href="https://www.instagram.com/frankmarvin_1/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow on Instagram" /></a>
+  <a href="https://www.instagram.com/_frank.ma/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow on Instagram" /></a>
   <a href="https://www.youtube.com/@FrankM-12"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe on YouTube" /></a>
 </p>
 
