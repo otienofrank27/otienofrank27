@@ -115,10 +115,6 @@ Contribution Activity
 
 <div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2300&pause=700&color=58A6FF&center=true&vCenter=true&width=600&lines=%F0%9F%8F%86+ACHIEVEMENTS;%F0%9F%8C%9F+KEEP+BUILDING;%F0%9F%9A%80+KEEP+IMPROVING" alt="Animated achievements heading" /></div>GitHub Achievements
 
-<div align="center"><img src="https://github.githubassets.com/assets/yolo-default-8f1f2e9e5c7b.png" width="150" alt="YOLO GitHub Achievement" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://github.githubassets.com/assets/pull-shark-default-9c8e5c0f5c7a.png" width="150" alt="Pull Shark GitHub Achievement" /><br/><br/>
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=600&lines=YOLO+%F0%9F%8C%88;PULL+SHARK+%F0%9F%A6%88;Two+achievements+unlocked+%F0%9F%8F%86" alt="Animated achievement text" /><br/><a href="https://github.com/otienofrank27">
 <img src="https://img.shields.io/badge/YOLO-Unlocked-7B61FF?style=for-the-badge&logo=github&logoColor=white" />
 </a><a href="https://github.com/otienofrank27">
