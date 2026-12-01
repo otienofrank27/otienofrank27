@@ -1,288 +1,152 @@
-<div align="center">
-
-<!-- ========================= -->
-<!-- HERO -->
-<!-- ========================= -->
-
-<img
-src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:0F1012,45:26292E,100:FF8A3D&text=MARVIN%20FRANK&fontColor=F3EEE6&fontSize=58&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%E2%80%A2%20BUILDER%20%E2%80%A2%20PROBLEM%20SOLVER&descAlignY=62&descSize=15&animation=fadeIn"
-width="100%"
-alt="Otieno Marvin Frank"
-/>
-
-<br>
-
-<img
-src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=FF8A3D&center=true&vCenter=true&width=850&lines=Software+Developer;Full+Stack+Developer;Building+Real-World+Software;Exploring+AI+%26+Cloud;Learning+by+Building"
-alt="Animated software developer introduction"
-/>
-
-<br><br>
-
-<a href="https://github.com/otienofrank27">
-<img src="https://img.shields.io/badge/GitHub-otienofrank27-181717?style=for-the-badge&logo=github" />
-</a>
-
-<a href="https://www.youtube.com/@FrankM-12">
-<img src="https://img.shields.io/badge/YouTube-FrankM--12-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+<!--
+  GitHub Profile README
+  Repository: github.com/otienofrank27/otienofrank27
+--><div align="center">  <!-- Animated Hero -->  <img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:0B1020,45:172554,100:0891B2&text=MARVIN%20FRANK&fontColor=FFFFFF&fontSize=54&fontAlignY=42&desc=SOFTWARE%20DEVELOPER%20%7C%20BUILDER%20%7C%20PROBLEM%20SOLVER&descAlignY=63&descSize=14&animation=twinkling" width="100%" alt="Marvin Frank — Software Developer" />  <!-- Animated Introduction -->  <a href="https://github.com/otienofrank27">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=Software+Developer;Building+web+applications+%26+automation;Exploring+cloud+%26+infrastructure;Learning+AI+%26+modern+technologies;Turning+ideas+into+real+software" alt="Animated introduction" />
+  </a>  <br/>  <!-- Social Badges -->  <p>
+    <a href="https://github.com/otienofrank27">
+      <img src="https://img.shields.io/badge/GitHub-otienofrank27-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+    </a><a href="https://www.youtube.com/@FrankM-12">
+  <img src="https://img.shields.io/badge/YouTube-FrankM--12-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube channel" />
 </a>
 
 <a href="https://www.instagram.com/_frank.ma/">
-<img src="https://img.shields.io/badge/Instagram-_frank.ma-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Instagram-_frank.ma-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram profile" />
 </a>
 
 <a href="https://wa.me/254748642275">
-<img src="https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  <img src="https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp contact" />
 </a>
 
-<br><br>
+  </p>  <!-- Live Profile Information -->  <img src="https://komarev.com/ghpvc/?username=otienofrank27&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" /><br/><br/>
 
-> **I turn ideas into practical digital products through code, curiosity, and continuous improvement.**
+  <p>
+    <i>
+      I turn ideas into practical digital products through code,
+      curiosity, and continuous improvement.
+    </i>
+  </p></div>---
 
-</div>
+<!-- Animated Section Divider --><div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=700&color=58A6FF&center=true&vCenter=true&width=500&lines=%F0%9F%91%A8%26%232005%3B%E2%80%8D%F0%9F%92%BB+ABOUT+ME" alt="About Me animated heading" />
+</div>About
 
----
+I'm a software and web developer driven by curiosity and the challenge of turning real-world problems into useful digital solutions. I enjoy working across the stack, learning new tools, and developing projects that combine functionality with thoughtful user experience.
 
-<!-- ========================= -->
-<!-- ABOUT -->
-<!-- ========================= -->
+- Build: web applications, automation tools, and software projects.
+- Explore: backend systems, databases, cloud technologies, and container infrastructure.
+- Value: clean implementation, reliability, security, and continuous learning.
+- Connect: open to exchanging ideas and collaborating on meaningful projects.
 
-# 👨‍💻 About Me
+<br/><div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2500&pause=600&color=58A6FF&center=true&vCenter=true&width=650&lines=Problem+%E2%86%92+Design+%E2%86%92+Code+%E2%86%92+Test+%E2%86%92+Improve;Always+learning.+Always+building.+Always+improving." alt="Animated development process" /></div>---
 
-```text
-╭──────────────────────────────────────────────────────────────╮
-│                                                                         │
-│   ~/github $ whoami                                                     │
-│                                                                         │
-│   Marvin Frank                                                          │
-│                                                                         │
-│   📍 Kenya                                                              │
-│   🎓 Computer Science Student                                           │
-│   💻 Web & Software Development                                         │
-│   🤖 AI & Automation                                                    │
-│   ☁️ Cloud & Infrastructure                                             │
-│                                                                         │
-╰──────────────────────────────────────────────────────────────╯
+Areas of Interest
 
-I'm a Software Developer and Information Technology student from Kenya interested in building useful software and solving real-world problems through technology.
-
-I enjoy working across the stack, learning new technologies and turning ideas into functional applications.
-
-🚀 What I Do
-
-- 🌐 Build responsive web applications
-- ⚙️ Develop backend systems and APIs
-- 🗄️ Design and work with databases
-- 🤖 Explore AI and automation
-- 🐳 Work with Docker and development infrastructure
-- 🔐 Focus on secure and maintainable applications
-- ☁️ Explore cloud computing and deployment
-- 📚 Learn continuously through real projects
+<div align="center"><a href="#">
+<img src="https://img.shields.io/badge/Web%20Development-Responsive%20Systems-0891B2?style=for-the-badge&logo=react&logoColor=white" />
+</a><a href="#">
+<img src="https://img.shields.io/badge/Automation-Workflow%20Tools-2563EB?style=for-the-badge&logo=githubactions&logoColor=white" />
+</a><a href="#">
+<img src="https://img.shields.io/badge/Infrastructure-Docker%20%26%20Deployment-172554?style=for-the-badge&logo=docker&logoColor=white" />
+</a><a href="#">
+<img src="https://img.shields.io/badge/Software%20Engineering-System%20Design-0891B2?style=for-the-badge&logo=code&logoColor=white" />
+</a></div>Area| What interests me
+Web development| Responsive interfaces, frontend architecture, and backend services
+Automation| Practical tools that simplify repetitive tasks and workflows
+Infrastructure| Docker, deployment workflows, hosting, and system administration
+Software engineering| Maintainable code, databases, application security, and system design
 
 ---
 
-🧠 Currently Learning
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2400&pause=700&color=58A6FF&center=true&vCenter=true&width=550&lines=%F0%9F%9A%80+TECH+STACK;%F0%9F%A7%A0+TOOLS+I+BUILD+WITH;%F0%9F%94%A5+TECHNOLOGIES+I+EXPLORE" alt="Animated Tech Stack heading" /></div>Tech Stack
 
-<div align="center"><img src="https://img.shields.io/badge/Next.js-0F1012?style=for-the-badge&logo=next.js&logoColor=F3EEE6" />
-<img src="https://img.shields.io/badge/NestJS-0F1012?style=for-the-badge&logo=nestjs&logoColor=FF8A3D" />
-<img src="https://img.shields.io/badge/Machine_Learning-0F1012?style=for-the-badge&logo=tensorflow&logoColor=FFD45C" />
-<img src="https://img.shields.io/badge/Cloud_Computing-0F1012?style=for-the-badge&logo=icloud&logoColor=8FD694" /></div>---
-
-🛠️ Tech Stack
+Technologies I work with and continue to explore.
 
 Languages
 
-<div align="center"><img src="https://skillicons.dev/icons?i=js,ts,python,java,c,cpp,php,kotlin&theme=dark" /></div>---
+<div align="center"><img src="https://skillicons.dev/icons?i=js,ts,python,java,c,cpp,php&theme=dark&perline=7" alt="Programming languages" /></div><br/>Frontend & Backend
 
-Frontend
+<div align="center"><img src="https://skillicons.dev/icons?i=react,vite,nodejs,django,dotnet&theme=dark&perline=5" alt="Frontend and backend technologies" /></div><br/>Databases & Infrastructure
 
-<div align="center"><img src="https://skillicons.dev/icons?i=react,vite,nextjs,html,css&theme=dark" /></div>---
+<div align="center"><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,docker,git,githubactions&theme=dark&perline=7" alt="Databases and infrastructure" /></div><br/>Tools & Design
 
-Backend
+<div align="center"><img src="https://skillicons.dev/icons?i=figma,postman,vscode&theme=dark&perline=5" alt="Tools and design technologies" /></div>---
 
-<div align="center"><img src="https://skillicons.dev/icons?i=nodejs,django,dotnet,nestjs&theme=dark" /></div>---
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2400&pause=700&color=58A6FF&center=true&vCenter=true&width=600&lines=%F0%9F%92%A1+CURRENTLY+LEARNING;%E2%9A%A1+EXPANDING+MY+SKILLS;%F0%9F%8C%90+BUILDING+FOR+THE+FUTURE" alt="Animated learning heading" /></div>Currently Learning
 
-Databases
+<div align="center"><img src="https://img.shields.io/badge/Next.js-0B1020?style=for-the-badge&logo=next.js&logoColor=white" />
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Machine%20Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Cloud%20Computing-2563EB?style=for-the-badge&logo=icloud&logoColor=white" /><br/><br/>
 
-<div align="center"><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite&theme=dark" /></div>---
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1800&pause=500&color=79C0FF&center=true&vCenter=true&width=650&lines=Next.js+%E2%86%92+NestJS+%E2%86%92+Machine+Learning+%E2%86%92+Cloud;Learning+through+real+projects+and+continuous+practice" alt="Animated learning path" /></div>---
 
-DevOps & Tools
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2300&pause=700&color=58A6FF&center=true&vCenter=true&width=500&lines=%F0%9F%9A%80+FEATURED+PROJECTS;%F0%9F%94%A8+BUILDING+REAL+SOLUTIONS;%F0%9F%92%BB+TURNING+IDEAS+INTO+CODE" alt="Animated projects heading" /></div>Featured Projects
 
-<div align="center"><img src="https://skillicons.dev/icons?i=docker,git,githubactions,postman,vscode,figma&theme=dark" /></div>---
+<div align="center"><a href="https://github.com/otienofrank27">
+<img src="https://img.shields.io/badge/GPA%20Calculator-Student%20Tool-0891B2?style=for-the-badge&logo=github" />
+</a><a href="https://github.com/otienofrank27">
+<img src="https://img.shields.io/badge/AI%20Assistant-AI%20Project-2563EB?style=for-the-badge&logo=github" />
+</a><a href="https://github.com/otienofrank27">
+<img src="https://img.shields.io/badge/Student%20Management%20System-Software%20Project-172554?style=for-the-badge&logo=github" />
+</a><a href="https://github.com/otienofrank27">
+<img src="https://img.shields.io/badge/MFO-Crypto%20Platform-0891B2?style=for-the-badge&logo=bitcoin&logoColor=white" />
+</a></div><br/><div align="center"><a href="https://github.com/otienofrank27">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=otienofrank27&repo=otienofrank27&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF" alt="Featured GitHub repository" />
+</a></div>---
 
-⚡ Technology Orbit
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2300&pause=700&color=58A6FF&center=true&vCenter=true&width=550&lines=%F0%9F%93%8A+GITHUB+ANALYTICS;%F0%9F%94%A5+LIVE+ACTIVITY;%F0%9F%93%88+PROGRESS+OVER+TIME" alt="Animated GitHub analytics heading" /></div>GitHub Analytics
 
-<div align="center">
-                 ┌──────────────┐
-                 │    NEXT.JS     │
-                 └──────┬───────┘
-                        │
-        ┌───────────────┼───────────────┐
-        │                  │                 │
-      REACT              NODE.JS           PYTHON
-        │                  │                 │
-        └───────────────┼───────────────┘
-                           │
-                   ┌──────┴───────┐
-                   │     DOCKER     │
-                   └──────────────┘
+<div align="center"><a href="https://github.com/otienofrank27">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=otienofrank27&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9" alt="GitHub statistics" />
+</a><a href="https://github.com/otienofrank27">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=otienofrank27&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used programming languages" />
+</a></div><br/><div align="center"><a href="https://github.com/otienofrank27">
+<img src="https://streak-stats.demolab.com?user=otienofrank27&hide_border=true&theme=tokyonight&background=0D1117&ring=58A6FF&fire=79C0FF&currStreakLabel=58A6FF" width="75%" alt="GitHub contribution streak for Marvin Frank" />
+</a></div>---
 
-Build → Test → Improve → Deploy → Repeat
+Contribution Activity
 
-</div>---
+<div align="center"><a href="https://github.com/otienofrank27">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=otienofrank27&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&hide_border=true&custom_title=Marvin%20Frank%20—%20Contribution%20Activity" width="95%" alt="GitHub contribution activity graph" />
+</a><br/><br/>
 
-🚀 Featured Projects
+<img src="https://raw.githubusercontent.com/otienofrank27/otienofrank27/output/github-contribution-grid-snake-dark.svg" width="95%" alt="Animated GitHub contribution snake" /></div>---
 
-</td></tr><tr><td width="50%" valign="top">🎓 Student Management System
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2300&pause=700&color=58A6FF&center=true&vCenter=true&width=600&lines=%F0%9F%8F%86+ACHIEVEMENTS;%F0%9F%8C%9F+KEEP+BUILDING;%F0%9F%9A%80+KEEP+IMPROVING" alt="Animated achievements heading" /></div>GitHub Achievements
 
-A system for managing student information and academic workflows.
+<div align="center"><a href="https://github.com/otienofrank27">
+<img src="https://github-profile-trophy.vercel.app/?username=otienofrank27&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=2&column=4" width="95%" alt="GitHub trophies" />
+</a></div>---
 
-Technology
+Development Philosophy
 
-"TypeScript" "Node.js" "PostgreSQL"
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1800&pause=500&color=58A6FF&center=true&vCenter=true&width=700&lines=IDEA+%E2%86%92+DESIGN+%E2%86%92+CODE+%E2%86%92+TEST;TEST+%E2%86%92+IMPROVE+%E2%86%92+DEPLOY+%E2%86%92+REPEAT;Build+it.+Test+it.+Improve+it.+Repeat." alt="Animated development philosophy" /></div>«Build it. Test it. Improve it. Repeat.»
 
-</td></tr>
-</table></div>---
-
-📊 GitHub Analytics
-
-<div align="center"><img
-src="https://github-readme-stats.vercel.app/api?username=otienofrank27&show_icons=true&hide_border=true&bg_color=0F1012&title_color=FF8A3D&text_color=F3EEE6&icon_color=FFD45C"
-width="49%"
-/>
-
-<img
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=otienofrank27&layout=compact&hide_border=true&bg_color=0F1012&title_color=FF8A3D&text_color=F3EEE6"
-width="49%"
-/>
-
-</div>---
-
-🔥 Contribution Streak
-
-<div align="center"><img
-src="https://streak-stats.demolab.com?user=otienofrank27&hide_border=true&background=0F1012&ring=FF8A3D&fire=FFD45C&currStreakLabel=FF8A3D&sideLabels=F3EEE6&currStreakNum=F3EEE6&sideNums=F3EEE6&dates=A29C94"
-width="85%"
-/>
-
-</div>---
-
-📈 Contribution Activity
-
-<div align="center"><img
-src="https://github-readme-activity-graph.vercel.app/graph?username=otienofrank27&bg_color=0F1012&color=F3EEE6&line=FF8A3D&point=FFD45C&area=true&hide_border=true"
-width="100%"
-/>
-
-</div>---
-
-🐍 Contribution Snake
-
-<div align="center"><img
-src="https://raw.githubusercontent.com/otienofrank27/otienofrank27/output/github-contribution-grid-snake.svg"
-alt="Animated GitHub contribution snake"
-/>
-
-</div>---
-
-🏆 GitHub Trophy Cabinet
-
-<div align="center"><img
-src="https://github-profile-trophy.vercel.app/?username=otienofrank27&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=4"
-width="95%"
-/>
-
-</div>---
-
-🏅 GitHub Achievements
-
-<div align="center">Achievement| Status
-🦈 Pull Shark| 🟠 Active
-⚡ Quickdraw| 🟡 Building
-🎯 YOLO| 🟢 Building
-🧠 Pair Extraordinaire| 🟢 Building
-⭐ Starstruck| 🟡 Building
-
-</div>---
-
-🎯 Development Philosophy
-
-<div align="center">
-         IDEA
-           │
-           ▼
-        RESEARCH
-           │
-           ▼
-          CODE
-           │
-           ▼
-         TEST
-           │
-           ▼
-        IMPROVE
-           │
-           ▼
-         DEPLOY
-           │
-           ▼
-        MAINTAIN
-           │
-           └──────────────► REPEAT
-
-«Build things. Break things. Learn. Improve. Build again.»
-
-</div>---
-
-📚 Areas of Interest
-
-Area| Focus
-🌐 Web Development| Responsive interfaces, frontend architecture and backend services
-⚙️ Automation| Tools that simplify repetitive tasks and workflows
-🤖 AI| AI applications, assistants and intelligent automation
-☁️ Cloud| Deployment, infrastructure and scalable systems
-🔐 Security| Secure authentication, APIs and application architecture
-🧩 Software Engineering| Clean code, system design and maintainability
+I believe good software is not only about writing code. It is about understanding the problem, designing practical solutions, building securely, testing carefully, and continuously improving the result.
 
 ---
 
-🌍 Connect With Me
+Coding & Problem Solving
 
-<div align="center"><a href="https://github.com/otienofrank27">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
-</a><a href="https://www.youtube.com/@FrankM-12">
-<img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-</a><a href="https://www.instagram.com/_frank.ma/">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+<div align="center"><img src="https://img.shields.io/badge/Problem%20Solving-Always%20Learning-0891B2?style=for-the-badge&logo=leetcode&logoColor=white" />
+<img src="https://img.shields.io/badge/Algorithms-Continuous%20Practice-2563EB?style=for-the-badge&logo=codeforces&logoColor=white" />
+<img src="https://img.shields.io/badge/Software%20Design-Building%20Systems-172554?style=for-the-badge&logo=github&logoColor=white" /><br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1800&pause=600&color=79C0FF&center=true&vCenter=true&width=650&lines=Think+%E2%86%92+Solve+%E2%86%92+Implement+%E2%86%92+Optimize;Learning+from+every+problem+I+solve" alt="Animated problem solving message" /></div>---
+
+Connect
+
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=650&lines=Let's+connect+%F0%9F%91%8B;Exchange+ideas+%F0%9F%92%A1;Build+something+meaningful+%F0%9F%9A%80;Collaborate+%26+grow+together+%F0%9F%A4%9D" alt="Animated connect message" /><br/><a href="https://github.com/otienofrank27">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="Follow on GitHub" />
 </a><a href="https://wa.me/254748642275">
-<img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+<img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Message on WhatsApp" />
+</a><a href="https://www.instagram.com/_frank.ma/">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow on Instagram" />
+</a><a href="https://www.youtube.com/@FrankM-12">
+<img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe on YouTube" />
 </a></div>---
 
-📊 Profile Views
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0891B2,50:172554,100:0B1020&section=footer&animation=twinkling" width="100%" alt="Animated footer" /><br/><img src="https://komarev.com/ghpvc/?username=otienofrank27&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" /><br/><br/>
 
-<div align="center"><img
-src="https://komarev.com/ghpvc/?username=otienofrank27&style=for-the-badge&color=FF8A3D&label=PROFILE+VIEWS"
-/>
-
-</div>---
-
-<div align="center">"~/github $ echo "Thanks for stopping by""
-
-Stay curious.
-Keep building.
-Solve real problems.
-Make an impact.
-
-🚀 Let's build something that scales.
-
-<br><img
-src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1000&color=8FD694&center=true&vCenter=true&width=650&lines=Code+%7C+Create+%7C+Learn+%7C+Repeat;Always+building+the+next+thing..."
-alt="Animated footer"
-/>
-
-</div>---
-
-<!--
-  OTIENO MARVIN FRANK
-  GitHub: github.com/otienofrank27
--->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2200&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Stay+curious.;Keep+building.;Keep+learning.;Make+an+impact." alt="Animated closing message" /><p><i>Stay curious. Keep building. Make an impact.</i></p></div>
