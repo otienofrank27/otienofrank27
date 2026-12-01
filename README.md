@@ -21,9 +21,7 @@
 
 <div align="center">
 
-<!-- ONLY TYPING ANIMATION IN THE README -->
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=48&duration=180&pause=1200&color=FFFFFF&center=true&vCenter=true&width=650&height=80&lines=MARVIN+FRANK" alt="Marvin Frank" />
+<img src="https://readme-typing-svg.demolab.com?font=Times%20New%20Roman&weight=700&size=48&duration=300&pause=1200&color=FFFFFF&center=true&vCenter=true&width=800&height=90&lines=M;MA;MAR;MARV;MARVI;MARVIN;MARVIN%20F;MARVIN%20FR;MARVIN%20FRA;MARVIN%20FRAN;MARVIN%20FRANK&repeat=true&delete=true&deleteDelay=500" alt="MARVIN FRANK typing animation" />
 
 <br/>
 
@@ -216,16 +214,6 @@ Technologies I work with and continue to explore.
 
 </div>
 
-<br/>
-
-<div align="center">
-
-<a href="https://github.com/otienofrank27">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=otienofrank27&repo=otienofrank27&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF" alt="Featured GitHub repository" />
-</a>
-
-</div>
-
 ---
 
 ## GitHub Analytics
@@ -234,45 +222,9 @@ Technologies I work with and continue to explore.
 
 <a href="https://github.com/otienofrank27">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=otienofrank27&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9" alt="GitHub statistics" />
-
-</a>
-
-<a href="https://github.com/otienofrank27">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=otienofrank27&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used programming languages" />
-
-</a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<a href="https://github.com/otienofrank27">
-
 <img src="https://streak-stats.demolab.com?user=otienofrank27&hide_border=true&theme=tokyonight&background=0D1117&ring=58A6FF&fire=79C0FF&currStreakLabel=58A6FF" width="75%" alt="GitHub contribution streak" />
 
 </a>
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<a href="https://github.com/otienofrank27">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=otienofrank27&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&hide_border=true&custom_title=Marvin%20Frank%20—%20Contribution%20Activity" width="95%" alt="GitHub contribution activity graph" />
-
-</a>
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/otienofrank27/otienofrank27/output/github-contribution-grid-snake-dark.svg" width="95%" alt="Animated GitHub contribution snake" />
 
 </div>
 
